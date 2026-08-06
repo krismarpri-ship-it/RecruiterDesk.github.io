@@ -1,0 +1,41 @@
+WHATSAPP BUSINESS AUTO-REPLY SETUP
+Personal number: +48 696 741 450
+Prepared: 6 August 2026
+
+IMPORTANT
+A static GitHub Pages website cannot send an automatic WhatsApp reply. The automatic reply must be configured inside the WhatsApp Business app used for +48 696 741 450.
+
+1. AUTOMATIC GREETING MESSAGE — RECOMMENDED
+
+Hello 👋 Thank you for contacting Priyantha Job Information.
+
+This is my personal job-information number, not an employer’s official WhatsApp. Please do not send your CV, passport, ID, visa, residence card, medical information, banking information, passwords or one-time codes here.
+
+Please send only:
+1) the job category you are asking about; and
+2) your preferred language.
+
+After I identify the relevant company, I may send you its verified official WhatsApp number. Please contact that company directly and send your formal application details only through the official company channel. Job availability and recruitment decisions are confirmed by the company, not by this personal number.
+
+2. QUICK REPLY FOR A VERIFIED COMPANY CONTACT
+Suggested shortcut: /official
+
+Official company contact ✅
+Company legal name: [INSERT VERIFIED COMPANY LEGAL NAME]
+Official WhatsApp: [INSERT VERIFIED OFFICIAL COMPANY NUMBER]
+Vacancy/category: [INSERT CATEGORY]
+
+Please contact the company directly. Send your CV or application details only after you verify the company name, vacancy and privacy information. I am not forwarding your personal data or documents.
+
+3. SHORTER GREETING — OPTIONAL
+
+Hello 👋 This is Priyantha’s personal job-information number. Please send only the job category and preferred language. Do not send CVs or documents here. After the relevant company is confirmed, I will provide its verified official WhatsApp number so you can contact the company and send your application details directly.
+
+4. OPERATING RULES
+
+- Never insert an unverified or confidential company number.
+- Do not auto-forward a candidate’s message, number or documents to a company.
+- If a candidate asks you to forward only their name and phone number, first identify the company and obtain a clear written “Yes”.
+- Do not promise a vacancy, work permit, visa, appointment or employment.
+- Delete inactive personal enquiries according to the retention period stated in the website privacy notice.
+- Reassess the legal notices before adding AI, CV parsing, scoring, matching or automatic candidate selection.
